@@ -39,7 +39,7 @@ pc-build-guide/
 
 ## 🧭 Course Themes
 
-- **Project management (PMUPM):** I wrote the scope statement first, used the TAME framework to plan for risks, broke the work into a schedule, revised the scope after peer review, and will close with a retrospective.
+- **Project management (PMUPM):** I wrote the scope statement first, used the TAME framework to plan for risks, broke the work into a schedule, revised the scope after peer review, and closed with a retrospective.
 - **Range:** I chose "withered technology" on purpose (Chapter 9): plain HTML and CSS, free tools, and GitHub Pages, which are all well understood and let me focus on the project instead of the tools. Building computers is also my version of a deliberate amateur's side project (Chapter 12), a hobby that supports the skills I want in my career.
 
 ## 🛠️ Built With
