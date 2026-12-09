@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A beginner-friendly guide to choosing parts and building your first desktop PC.">
+  <title>First PC Build Guide | Rockne Dean</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <h1>First PC Build Guide</h1>
+    <p class="tagline">Choose the parts, check they work together, and put them in the case.</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="start">
+      <h2>Start here</h2>
+      <p>
+        This guide walks you through choosing parts and building your first desktop PC. You do not need
+        any experience. By the end you will know what each part does, how to check that your parts work
+        together, and the order to install everything.
+      </p>
+      <p>
+        Read the parts section first, then use the compatibility checklist before you buy anything.
+        Want to know who wrote this guide? Visit the <a href="about.html">About page</a>.
+      </p>
+    </section>
+
+    <section id="parts">
+      <h2>The seven parts you need</h2>
+      <p>Every desktop PC is built from the same seven kinds of parts. Each one lists what it does and what to check before you buy.</p>
+
+      <article class="part">
+        <h3>Processor (CPU)</h3>
+        <p>The processor does the calculating for everything your computer runs. It is the main factor in how quickly general tasks happen.</p>
+        <p class="check"><strong>What to check:</strong> The CPU must fit your motherboard's socket, and the motherboard must support that CPU. Look at the motherboard maker's list of supported CPUs. Some CPUs include a cooler in the box and some do not, so find out whether you need to buy one.</p>
+      </article>
+
+      <article class="part">
+        <h3>Motherboard</h3>
+        <p>The motherboard is the main circuit board. Every other part plugs into it, and it decides which CPU, memory, and storage you can use.</p>
+        <p class="check"><strong>What to check:</strong> The socket type, the memory type it accepts (DDR4 or DDR5), its size (ATX, micro-ATX, or Mini-ITX), and how many storage connections it has.</p>
+      </article>
+
+      <article class="part">
+        <h3>Memory (RAM)</h3>
+        <p>Memory holds the programs and files you are using right now. More memory lets you keep more things open at once.</p>
+        <p class="check"><strong>What to check:</strong> The memory type must match your motherboard, because DDR4 and DDR5 do not fit each other's slots. Two matching sticks usually perform better than one stick of the same total size. Many first builds start with 16 GB.</p>
+      </article>
+
+      <article class="part">
+        <h3>Storage</h3>
+        <p>Storage keeps your operating system, programs, and files when the computer is off. A solid-state drive (SSD) is much faster than a hard disk drive, so most first builds use an SSD for the operating system.</p>
+        <p class="check"><strong>What to check:</strong> Whether the drive plugs into an M.2 slot or uses SATA cables, and that your motherboard has that connection.</p>
+      </article>
+
+      <article class="part">
+        <h3>Graphics card (GPU)</h3>
+        <p>The graphics card draws what you see on screen and does the heavy work for games and video editing. Some CPUs have built-in graphics, so you may not need a separate card for everyday use.</p>
+        <p class="check"><strong>What to check:</strong> The card's length against the space in your case, which power connectors it needs, and the power supply wattage the card maker recommends.</p>
+      </article>
+
+      <article class="part">
+        <h3>Power supply (PSU)</h3>
+        <p>The power supply converts wall power into the power each part uses. Its wattage rating shows how much it can deliver.</p>
+        <p class="check"><strong>What to check:</strong> That it has enough wattage for your parts, the right connectors for your motherboard and graphics card, and a solid warranty. This is not the place to save money.</p>
+      </article>
+
+      <article class="part">
+        <h3>Case</h3>
+        <p>The case holds every part together, protects them, and gives air a path to cool them.</p>
+        <p class="check"><strong>What to check:</strong> That it supports your motherboard size, has room for your graphics card and CPU cooler, and has fan mounts for airflow.</p>
+      </article>
+    </section>
+
+    <section id="diagram">
+      <h2>How the parts fit together</h2>
+      <figure class="diagram-figure">
+        <svg class="diagram" viewBox="0 0 640 420" role="img" aria-labelledby="diagram-title diagram-desc">
+          <title id="diagram-title">Diagram of how the main PC parts connect</title>
+          <desc id="diagram-desc">
+            A case contains the motherboard in the center. The CPU and memory connect to the motherboard on its left.
+            Storage and the graphics card connect to the motherboard on its right. The power supply sits below the
+            motherboard and sends power to the motherboard and to the graphics card.
+          </desc>
+
+          <rect class="d-case" x="10" y="10" width="620" height="400" rx="8"></rect>
+          <text class="d-text d-case-label" x="26" y="36">Case</text>
+
+          <line class="d-line" x1="170" y1="105" x2="230" y2="105"></line>
+          <line class="d-line" x1="170" y1="175" x2="230" y2="175"></line>
+          <line class="d-line" x1="470" y1="105" x2="410" y2="105"></line>
+          <line class="d-line" x1="470" y1="175" x2="410" y2="175"></line>
+
+          <line class="d-power" x1="320" y1="320" x2="320" y2="250"></line>
+          <path class="d-power" d="M430 350 H535 V200"></path>
+
+          <rect class="d-board" x="230" y="60" width="180" height="190" rx="6"></rect>
+          <text class="d-text d-board-text" x="320" y="160">Motherboard</text>
+
+          <rect class="d-part" x="40" y="80" width="130" height="50" rx="4"></rect>
+          <text class="d-text" x="105" y="110">CPU</text>
+
+          <rect class="d-part" x="40" y="150" width="130" height="50" rx="4"></rect>
+          <text class="d-text" x="105" y="180">Memory (RAM)</text>
+
+          <rect class="d-part" x="470" y="80" width="130" height="50" rx="4"></rect>
+          <text class="d-text" x="535" y="110">Storage</text>
+
+          <rect class="d-part" x="470" y="150" width="130" height="50" rx="4"></rect>
+          <text class="d-text" x="535" y="180">Graphics card</text>
+
+          <rect class="d-part" x="210" y="320" width="220" height="60" rx="4"></rect>
+          <text class="d-text" x="320" y="355">Power supply</text>
+        </svg>
+        <figcaption>
+          Solid lines show parts that plug into the motherboard. Dashed lines show power cables from the power supply.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="compatibility">
+      <h2>Compatibility checklist</h2>
+      <p>Check each item before you buy, and tick the box as you go. Matching these is the best way to avoid returns. Your ticks reset when you reload the page.</p>
+      <ul class="checklist">
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The CPU socket matches the motherboard socket, and the motherboard supports that CPU.</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The memory type (DDR4 or DDR5) matches what the motherboard accepts.</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The case supports the motherboard size (ATX, micro-ATX, or Mini-ITX).</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The storage drive type (M.2 or SATA) matches a connection on the motherboard.</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The graphics card fits the case and does not block other parts.</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The power supply has enough wattage and the right connectors for the graphics card.</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox">
+            <span>The CPU cooler supports your CPU socket and fits inside the case.</span>
+          </label>
+        </li>
+      </ul>
+    </section>
+
+    <section id="assembly">
+      <h2>Building it, step by step</h2>
+      <p>
+        You need a Phillips screwdriver and a clear table. Keep the manuals for your motherboard and case
+        nearby, because layouts differ.
+      </p>
+      <p class="tip">
+        <span class="badge">Pro tip</span>
+        Before you touch any part, touch the bare metal of the case to discharge static electricity.
+      </p>
+      <ol class="steps">
+        <li><strong>Install the CPU.</strong> With the motherboard on its box, open the socket, line up the small triangle marker on the CPU with the one on the socket, and lower it in without pressing hard.</li>
+        <li><strong>Install the memory.</strong> Open the clips on the memory slots, line up the notch, and press down until the clips click. Check the motherboard manual for which slots to use if you have two sticks.</li>
+        <li><strong>Install the storage drive.</strong> If you use an M.2 drive, fit it into its slot on the motherboard and secure it with the small screw.</li>
+        <li><strong>Install the CPU cooler.</strong> Follow the cooler's manual, remove any plastic film from its base, and connect its fan cable to the motherboard.</li>
+        <li><strong>Mount the motherboard in the case.</strong> Make sure the metal standoffs match your motherboard size, then screw the board in. Install the power supply in its bay.</li>
+        <li><strong>Install the graphics card.</strong> Put it into the top long slot on the motherboard and screw it to the case.</li>
+        <li><strong>Connect the cables.</strong> Plug in the main motherboard power cable, the CPU power cable, the graphics card power cable, and the small front-panel cables for the power button and USB ports.</li>
+        <li><strong>Check, then turn it on.</strong> Look over every connection, plug the monitor into the graphics card, and press the power button. Use a USB drive to install your operating system.</li>
+      </ol>
+    </section>
+
+    <section id="mistakes" class="callout">
+      <h2>Common mistakes to avoid</h2>
+      <p><span class="badge">Caution</span> Check this list before you press the power button.</p>
+      <ul>
+        <li><strong>Buying before checking compatibility.</strong> Use the checklist above and a free online parts-list checker before you pay.</li>
+        <li><strong>Leaving the plastic film on the cooler.</strong> Look at the base of the cooler and peel off any film before you install it.</li>
+        <li><strong>Plugging the monitor into the motherboard.</strong> If you have a graphics card, the monitor cable goes into the card, not the motherboard.</li>
+        <li><strong>Not pressing parts in fully.</strong> Memory and power cables must click into place. A part that is only half in is a common reason a new PC will not start.</li>
+        <li><strong>Missing or wrong standoffs.</strong> Standoffs lift the motherboard off the case. Extra ones under the wrong spot can short the board, so match them to your motherboard.</li>
+        <li><strong>Skipping the memory speed setting.</strong> Memory often runs slower than advertised until you turn on its XMP or EXPO profile in the BIOS settings.</li>
+        <li><strong>Forcing a part that does not fit.</strong> If something resists, stop and check its direction and the manual. Forcing can bend pins.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Built by Rockne Dean. Read more <a href="about.html">about this guide and its author</a>, or find the
+      source on <a href="https://github.com/rocknedean/pc-build-guide">GitHub</a>.
+    </p>
+  </footer>
+</body>
+</html>
