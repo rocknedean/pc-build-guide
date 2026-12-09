@@ -1,0 +1,387 @@
+/* ==========================================================
+   style.css
+   Project 03: First PC Build Guide
+   Author: Rockne Dean
+
+   One stylesheet for both pages (index.html and about.html).
+   Palette: a calm, high-readability scheme for first-time builders,
+   similar to modern documentation sites.
+
+   --bg          #F8FAFC   60%  page background (cool off-white, less glare than pure white)
+   --card        #E2E8F0   30%  step boxes, checklist, borders
+   --text        #0F172A   body text and headings (deep navy-charcoal)
+   --accent      #2563EB   10%  links, active page, step numbers, diagram board
+   --amber       #F59E0B   secondary highlight: Pro tip and Caution callouts, power cables
+
+   Two supporting colors are derived from the palette:
+   --muted       #475569   captions and notes (a softer shade of the text color)
+   --accent-dark #1D4ED8   link hover (a darker shade of the accent)
+
+   Contrast notes: text on the page background is about 17:1, links on the
+   page background are about 5:1, and white on the accent is about 5:1.
+   Links are not used inside the gray cards, where blue would fall below 4.5:1.
+   ========================================================== */
+
+/* ---------- Design tokens ---------- */
+:root {
+  --bg: #F8FAFC;
+  --card: #E2E8F0;
+  --text: #0F172A;
+  --accent: #2563EB;
+  --accent-dark: #1D4ED8;
+  --amber: #F59E0B;
+  --muted: #475569;
+  --amber-tint: rgba(245, 158, 11, 0.14);
+
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Arial, Helvetica, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------- Page-wide styles ---------- */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.7;                /* open spacing improves readability */
+  margin: 0 auto;                  /* centers the content column */
+  max-width: 46rem;                /* keeps lines short enough to read comfortably */
+  padding: 24px 24px 48px;
+}
+
+/* ---------- Skip link (keyboard users) ---------- */
+.skip-link {
+  background: var(--text);
+  color: var(--bg);
+  left: 16px;
+  padding: 8px 14px;
+  position: absolute;
+  top: -60px;                      /* hidden above the page until focused */
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  border-bottom: 3px solid var(--card);
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+}
+
+h1 {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin: 16px 0 8px;
+}
+
+.tagline {
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0 0 16px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  border-bottom: 3px solid transparent;
+  display: block;
+  font-weight: bold;
+  padding: 6px 4px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  border-bottom-color: var(--card);
+}
+
+nav a[aria-current="page"] {
+  border-bottom-color: var(--accent);  /* marks the page you are on */
+}
+
+/* ---------- Headings ---------- */
+h2 {
+  border-left: 4px solid var(--accent);  /* cobalt accent marks each new section */
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  line-height: 1.3;
+  margin: 48px 0 12px;
+  padding-left: 12px;
+}
+
+h3 {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  margin: 0 0 4px;
+}
+
+/* ---------- Text and links ---------- */
+p {
+  margin: 0 0 16px;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent-dark);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Parts list (homepage) ---------- */
+.part {
+  border-top: 2px solid var(--card);
+  margin-top: 20px;
+  padding-top: 16px;
+}
+
+.check {
+  color: var(--muted);
+}
+
+/* ---------- Pro tip and caution badges ---------- */
+.badge {
+  background: var(--amber);
+  border-radius: 999px;
+  color: var(--text);
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-right: 8px;
+  padding: 2px 12px;
+}
+
+.tip {
+  background: var(--amber-tint);
+  border-left: 4px solid var(--amber);
+  border-radius: 0 6px 6px 0;
+  margin: 0 0 16px;
+  padding: 12px 16px;
+}
+
+/* ---------- Parts diagram ---------- */
+figure {
+  background: #FFFFFF;
+  border: 2px solid var(--card);
+  border-radius: 6px;
+  margin: 24px 0;
+  padding: 16px;
+}
+
+figure img,
+.diagram {
+  display: block;
+  height: auto;
+  max-width: 100%;                 /* scales down on narrow screens */
+}
+
+.diagram {
+  width: 100%;
+}
+
+figcaption {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+/* Diagram shapes. Solid lines and dashed lines mean different things,
+   so the meaning does not depend on color alone. */
+.d-case {
+  fill: none;
+  stroke: var(--muted);
+  stroke-dasharray: 2 6;
+  stroke-width: 2;
+}
+
+.d-board {
+  fill: var(--accent);
+}
+
+.d-part {
+  fill: #FFFFFF;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.d-line {
+  stroke: var(--text);
+  stroke-width: 3;
+}
+
+.d-power {
+  fill: none;
+  stroke: var(--amber);
+  stroke-dasharray: 8 6;
+  stroke-width: 5;
+}
+
+.d-text {
+  fill: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  text-anchor: middle;
+}
+
+.d-case-label {
+  fill: var(--muted);
+  font-weight: bold;
+  text-anchor: start;
+}
+
+.d-board-text {
+  fill: #FFFFFF;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ---------- Compatibility checklist (native checkboxes) ---------- */
+.checklist {
+  background: var(--card);
+  border-radius: 6px;
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 12px 20px;
+}
+
+.checklist label {
+  align-items: flex-start;
+  cursor: pointer;                 /* the whole line is clickable */
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+}
+
+.checklist input[type="checkbox"] {
+  accent-color: var(--accent);     /* cobalt check mark */
+  flex: none;
+  height: 1.3rem;
+  margin: 0.2rem 0 0;
+  width: 1.3rem;
+}
+
+.checklist input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.checklist input[type="checkbox"]:checked + span {
+  color: var(--muted);             /* ticked items fade slightly */
+}
+
+/* ---------- Assembly steps ---------- */
+.steps {
+  counter-reset: step;
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.steps li {
+  background: var(--card);
+  border-radius: 6px;
+  counter-increment: step;
+  margin-bottom: 10px;
+  padding: 12px 16px 12px 60px;
+  position: relative;
+}
+
+.steps li::before {                  /* cobalt number badge for each step */
+  align-items: center;
+  background: var(--accent);
+  border-radius: 50%;
+  color: #FFFFFF;
+  content: counter(step);
+  display: flex;
+  font-family: var(--serif);
+  font-weight: bold;
+  height: 32px;
+  justify-content: center;
+  left: 16px;
+  position: absolute;
+  top: 12px;
+  width: 32px;
+}
+
+/* ---------- Common mistakes panel ---------- */
+.callout {
+  background: var(--amber-tint);
+  border-left: 6px solid var(--amber);
+  border-radius: 0 6px 6px 0;
+  margin-top: 48px;
+  padding: 4px 20px 16px;
+}
+
+.callout h2 {
+  border-left: 0;                  /* the panel already has an amber edge */
+  margin-top: 16px;
+  padding-left: 0;
+}
+
+.callout ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.callout li {
+  margin-bottom: 10px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  border-top: 3px solid var(--card);
+  font-size: 0.95rem;
+  margin-top: 48px;
+  padding-top: 16px;
+}
+
+/* ---------- Narrow screens ---------- */
+@media (max-width: 30rem) {
+  body {
+    padding: 16px 16px 40px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .callout {
+    padding: 4px 14px 14px;
+  }
+
+  .steps li {
+    padding-left: 56px;
+  }
+}
