@@ -78,11 +78,11 @@ This is the working version of the risk plan, with the actions that now go into 
 
 | Risk | Score | Strategy | Action items | Owner | When |
 |---|---|---|---|---|---|
-| R2 Time overrun | 15 | Mitigate + Eliminate | Block 2 to 2.5 hours daily; check progress against the WBS at the end of each session; cut optional polish first | R. Dean | Daily, 11/30 to 12/09 |
+| R2 Time overrun | 15 | Mitigate + Eliminate | Block 2 to 3 hours daily; check progress against the WBS at the end of each session; cut optional polish first | R. Dean | Daily, 11/30 to 12/09 |
 | R1 Peer review timing | 8 | Mitigate | Feedback received from Aisha Faiza and addressed in `docs/scope.md`; finalize the revision by 12/07; finish most CSS before 12/06 | R. Dean | 11/29 to 12/07 |
 | R3 Inaccurate content | 12 | Mitigate + Eliminate | Verify claims against manuals or reputable guides; avoid specific products and prices; proofread on 12/07 | R. Dean | 12/03, 12/07 |
 | R4 Scope creep | 12 | Eliminate | Review Exclusions before each work session; log new ideas; use a change request if needed | R. Dean | Throughout |
-| R5 Retrospective from memory | 12 | Add a 5-minute log entry after every session; write the retrospective from the log | R. Dean | Daily; 12/08 |
+| R5 Retrospective from memory | 12 | Mitigate | Add a 5-minute log entry after every session; write the retrospective from the log | R. Dean | Daily; 12/08 |
 | R6 GitHub problems | 10 | Mitigate | Create repo and publish placeholder early | R. Dean | 11/30 to 12/01 |
 | R7 Late validation errors | 8 | Mitigate | Validate both pages on 12/05 | R. Dean | 12/05 |
 | R8 Lost work | 5 | Accept + Mitigate | Commit after every session | R. Dean | Daily |
@@ -107,7 +107,7 @@ The WBS lists the **deliverables** (the "what"), the **components** that make up
 | | 2.3 `style.css` | 2.3.1 base styles; 2.3.2 navigation and lists; 2.3.3 finish and responsive check |
 | | 2.4 Quality checks | 2.4.1 validate; 2.4.2 fix and proofread |
 | **3. Repository and Publishing** | 3.1 to 3.5 | 3.1 create repo; 3.2 enable Pages and publish a placeholder; 3.3 confirm live site; 3.4 `README.md` (including the diagram note); 3.5 link test |
-| **4. Final Check and Submission** | 4.1 to 4.2 | 4.1 check Desired Results; 4.2 submit the link |
+| **4. Final Check and Submission** | 4.1 to 4.3 | 4.1 check Desired Results and the submission checklist; 4.2 submit the repository and live site URLs; 4.3 upload the backup copy |
 | **5. Reserve** | 5.1 to 5.2 | Buffer time held back for risk R2 |
 
 ### Step 2: Sequence the Activities (Dependencies)
