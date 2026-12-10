@@ -58,7 +58,7 @@ This retrospective looks back at how the project went, following PMUPM Chapter 7
 | Live GitHub Pages site loads and links work | Done. The site is live and every link works. |
 | Content accurate, with the diagram and Common Mistakes section | Done. Parts facts were checked against general knowledge and my own building experience. |
 | README links to the live site and `docs/` | Done |
-| Submission delivered on time | In progress. I am submitting on 12/09/2026, the due date. |
+| Submission delivered on time | Done. I submitted on 12/09/2026, the due date. |
 
 ## Closing Checklist
 
@@ -66,7 +66,7 @@ This retrospective looks back at how the project went, following PMUPM Chapter 7
 - [x] Scope revised from peer feedback
 - [x] Live site tested on both pages
 - [x] Both pages validated with 0 errors
-- [ ] Repository URL and live site URL submitted in Canvas, with the backup upload
+- [x] Repository URL and live site URL submitted in Canvas, with the backup upload
 - [x] Lessons recorded in this retrospective
 
 ## What I Learned
